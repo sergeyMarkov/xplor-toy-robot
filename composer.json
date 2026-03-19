@@ -1,0 +1,28 @@
+{
+    "name": "sergeymarkov/xplor-toy-robot",
+    "description": "Toy Robot Simulator",
+    "type": "project",
+    "require": {
+        "php": "^8.1",
+        "vlucas/phpdotenv": "^5.6"
+    },
+    "require-dev": {
+        "phpunit/phpunit": "^10.5"
+    },
+    "autoload": {
+        "psr-4": {
+            "Xplor\\ToyRobot\\": "src/"
+        }
+    },
+    "autoload-dev": {
+        "psr-4": {
+            "Xplor\\ToyRobot\\Tests\\": "tests/"
+        }
+    },
+    "bin": [
+        "bin/toy-robot.php"
+    ],
+    "scripts": {
+        "test": "phpunit"
+    }
+}
